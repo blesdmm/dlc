@@ -1,6 +1,6 @@
-https://admin.tianmiao.icu/api/v1/client/subscribe?token=e05820103331272fb81b706972500fab
-https://www.yywhale.com/api/v1/client/subscribe?token=6ca98c03b445c4305d3d9c1f2c63084e
-https://api.dongaikeng.com/subscribe/e2c686cd51497a4b062a731004f35b57
-https://www.fankeyundingyue.space/fckwec/vip/client/subscribe?token=f2f5a4fbe138479677fa567b85b1aaea
-https://www.fankeyundingyue.space/fckwec/vip/client/subscribe?token=8e7b0aad8574ef6a61fb56a7b355fba2
-https://blackvpn.monster/s/1095879fb1d54a5d04aac597e8e8508a
+https://api.dongaikeng.com/subscribe/58850c4be3949a77b43ccc19856c444d
+https://www.fankeyundingyue.space/fckwec/vip/client/subscribe?token=85b3263a94cb14b4e588303311cffb10
+https://www.yywhale.com/api/v1/client/subscribe?token=fa463ccbf27fadc16da823b18f53ad71
+https://blackvpn.monster/s/68d1dcab337642be6602978d713ed143
+https://www.fankeyundingyue.space/fckwec/vip/client/subscribe?token=3423ea82780a78950ea4cf076acf9320
+https://admin.tianmiao.icu/api/v1/client/subscribe?token=3058b404ba69b4cb71743270a20ba92c
