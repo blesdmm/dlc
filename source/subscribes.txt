@@ -1,7 +1,6 @@
-https://api.dongaikeng.com/subscribe/271de35fe6ebeed3894aff136bd3cb8e
-https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=ff2a89190f32246b8d5f30e4456e7c2b
-https://www.yywhale.com/api/v1/client/subscribe?token=fe291e71acf4ef1cbb9a197149ee482c
-https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=f06de760609c7aad913a5986132ecad9
-https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=0e1fb03a2636e64f18c4194e24675ec0
-https://shopdcom.pro/api/v1/client/subscribe?token=88fa49dabba4dafdebcb309ca001fe21
-https://www.wm1.top/s/1171331627c106aa00140a9b251a760e
+https://www.yywhale.com/api/v1/client/subscribe?token=bfec4efde933619f3df14e6390139258
+https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=5bb68efbcb47dd2d90ec9ec2a382453e
+https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=1d3082be97e936eccb068fa72db59980
+https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=cd210b9124ed10fcf6df4d3efa1b8460
+https://www.wm1.top/s/39e2b53ebd05fa10ac4828e3ea9ca805
+https://api.dongaikeng.com/subscribe/17cd9c1485864d270fb896828e5ec9e2
