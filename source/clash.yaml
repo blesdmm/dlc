@@ -1,4 +1,4 @@
 proxies:
-  - {name: 🇲🇾 马来西亚01, server: my1.wmcdn.top, port: 2011, password: 7e6a6296-8747-40b9-a066-2f008929dfb8, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 7e6a6296-8747-40b9-a066-2f008929dfb8}
-  - {name: 🇺🇸 美国01, server: us1.wmcdn.top, port: 2033, password: 7e6a6296-8747-40b9-a066-2f008929dfb8, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 7e6a6296-8747-40b9-a066-2f008929dfb8}
-  - {name: 🇭🇰 香港01, server: hk1.wmcdn.top, port: 2022, password: 7e6a6296-8747-40b9-a066-2f008929dfb8, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 7e6a6296-8747-40b9-a066-2f008929dfb8}
+  - {name: 🇲🇾 马来西亚01, server: my1.wmcdn.top, port: 2011, password: 0035440b-eb9e-4361-bc1c-0a9e12549993, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 0035440b-eb9e-4361-bc1c-0a9e12549993}
+  - {name: 🇭🇰 香港01, server: hk1.wmcdn.top, port: 2022, password: 0035440b-eb9e-4361-bc1c-0a9e12549993, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 0035440b-eb9e-4361-bc1c-0a9e12549993}
+  - {name: 🇺🇸 美国01, server: us1.wmcdn.top, port: 2033, password: 0035440b-eb9e-4361-bc1c-0a9e12549993, skip-cert-verify: true, sni: "", type: anytls, udp: true, username: 0035440b-eb9e-4361-bc1c-0a9e12549993}
